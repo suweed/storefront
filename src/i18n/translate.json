@@ -1,0 +1,630 @@
+{
+    "loading": {
+        "es": "Cargando...",
+        "en": "Loading..."
+    },
+    "edit": {
+        "es": "Editar",
+        "en": "Edit"
+    },
+    "view": {
+        "es": "Ver",
+        "en": "View"
+    },
+    "edit_item": {
+        "es": "Editar producto",
+        "en": "Edit product"
+    },
+    "remove": {
+        "es": "Eliminar",
+        "en": "Remove"
+    },
+    "save": {
+        "es": "Guardar",
+        "en": "Save"
+    },
+    "cancel": {
+        "es": "Cancelar",
+        "en": "Cancel"
+    },
+    "close": {
+        "es": "Cerrar",
+        "en": "Close"
+    },
+    "search_input_placeholder": {
+        "es": "Buscar productos...",
+        "en": "Search products..."
+    },
+    "menu_home": {
+        "es": "Inicio",
+        "en": "Home"
+    },
+    "menu_categories": {
+        "es": "Categorias",
+        "en": "Categories"
+    },
+    "cart_title": {
+        "es": "Tu carrito",
+        "en": "Your cart"
+    },
+    "mini_cart_empty": {
+        "es": "Aún sin productos",
+        "en": "Still no products"
+    },
+    "added_to_cart_success": {
+        "es": "Producto agregado al carrito.",
+        "en": "Product added to cart."
+    },
+    "cart_fail_authorized": {
+        "es": "Debes iniciar sesión para continuar con tu compra.",
+        "en": "You must log in to continue with your purchase."
+    },
+    "update_cart_success": {
+        "es": "Carrito actualizado correctamente.",
+        "en": "Cart updated successfully."
+    },
+    "cart_item_not_found_or_session_expired": {
+        "es": "Tu sesión ha caducado o el producto ya no está en el carrito. <a href='#' id='open-login-modal' class='underline text-blue-600'>Inicia sesión de nuevo</a>.",
+        "en": "Your session has expired or the product is no longer in the cart. <a href='#' id='open-login-modal' class='underline text-blue-600'>Log in again</a>."
+    },
+    "address_created_success": {
+        "es": "Dirección creada correctamente.",
+        "en": "Address created successfully."
+    },
+    "address_updated_success": {
+        "es": "Dirección actualizada correctamente.",
+        "en": "Address updated successfully."
+    },
+    "remove_cart_success": {
+        "es": "Producto eliminado del carrito.",
+        "en": "Product removed from cart."
+    },
+    "description": {
+        "es": "Descripción",
+        "en": "Description"
+    },
+    "my_profile": {
+        "es": "Mi perfil",
+        "en": "My profile"
+    },
+    "login": {
+        "es": "Iniciar sesión",
+        "en": "Login"
+    },
+    "login_message": {
+        "es": "Debes iniciar sesión para continuar con tu compra.",
+        "en": "You must log in to continue with your purchase."
+    },
+    "logout_message_success": {
+        "es": "Has cerrado sesión correctamente.",
+        "en": "You have logged out successfully."
+    },
+    "logout": {
+        "es": "Cerrar sesión",
+        "en": "Logout"
+    },
+    "loginSuccess": {
+        "es": "¡Has iniciado sesión correctamente!",
+        "en": "You have logged in successfully!"
+    },
+    "loginError": {
+        "es": "Error al iniciar sesión. Por favor, verifica tus credenciales.",
+        "en": "Login error. Please check your credentials."
+    },
+    "error_delete_address": {
+        "es": "Error al eliminar dirección",
+        "en": "Error deleting address"
+    },
+    "address_delete_success": {
+        "es": "Dirección eliminada correctamente.",
+        "en": "Address deleted successfully."
+    },
+    "error_update_address": {
+        "es": "Error al actualizar dirección",
+        "en": "Error updating address"
+    },
+    "error_save_address": {
+        "es": "Error al guardar dirección",
+        "en": "Error saving address"
+    },
+    "error_create_order": {
+        "es": "Error al crear la orden",
+        "en": "Error creating order"
+    },
+    "email": {
+        "es": "Email",
+        "en": "Email"
+    },
+    "name": {
+        "es": "Nombre",
+        "en": "Name"
+    },
+    "first_name": {
+        "es": "Nombre",
+        "en": "First name"
+    },
+    "last_name": {
+        "es": "Apellido",
+        "en": "Last name"
+    },
+    "street": {
+        "es": "Calle",
+        "en": "Street"
+    },
+    "number": {
+        "es": "Número",
+        "en": "Number"
+    },
+    "city": {
+        "es": "Ciudad",
+        "en": "City"
+    },
+    "postcode": {
+        "es": "Código Postal",
+        "en": "Postcode"
+    },
+    "select_state": {
+        "es": "Seleccionar estado",
+        "en": "Select state"
+    },
+    "date_of_birth": {
+        "es": "Fecha de nacimiento",
+        "en": "Date of birth"
+    },
+    "is_subscribed_newsletter": {
+        "es": "Suscripción a newsletter",
+        "en": "Newsletter subscription"
+    },
+    "gender": {
+        "es": "Género",
+        "en": "Gender"
+    },
+    "created_at": {
+        "es": "Miembro desde",
+        "en": "Member since"
+    },
+    "password": {
+        "es": "Contraseña",
+        "en": "Password"
+    },
+    "information": {
+        "es": "Información",
+        "en": "Information"
+    },
+    "phone_abrev": {
+        "es": "Tel",
+        "en": "Ph"
+    },
+    "confirm_delete_address": {
+        "es": "¿Seguro que deseas eliminar esta dirección?",
+        "en": "Are you sure you want to delete this address?"
+    },
+    "orders": {
+        "es": "Pedidos",
+        "en": "Orders"
+    },
+    "addresses": {
+        "es": "Direcciones",
+        "en": "Addresses"
+    },
+    "loggingIn": {
+        "es": "Ingresando...",
+        "en": "Logging in..."
+    },
+    "not_logged_in": {
+        "es": "Debes iniciar sesión.",
+        "en": "You must log in."
+    },
+    "loading_info": {
+        "es": "Cargando información...",
+        "en": "Loading information..."
+    },
+    "session_expired_title": {
+        "es": "Sesión expirada",
+        "en": "Session expired"
+    },
+    "session_expired": {
+        "es": "Tu sesión ha caducado. Por favor, vuelve a iniciar sesión.",
+        "en": "Your session has expired. Please log in again."
+    },
+    "loading_addresses": {
+        "es": "Cargando direcciones...",
+        "en": "Loading addresses..."
+    },
+    "address": {
+        "es": "Dirección",
+        "en": "Address"
+    },
+    "new_address": {
+        "es": "Nueva dirección",
+        "en": "New address"
+    },
+    "edit_address": {
+        "es": "Editar dirección",
+        "en": "Edit address"
+    },
+    "no_address_default": {
+        "es": "No definida",
+        "en": "Not defined"
+    },
+    "shipping_address_default": {
+        "es": "Dirección de envío principal",
+        "en": "Default shipping address"
+    },
+    "billing_address_default": {
+        "es": "Dirección de facturación principal",
+        "en": "Default billing address"
+    },
+    "my_addresses": {
+        "es": "Mis direcciones",
+        "en": "My addresses"
+    },
+    "address_details": {
+        "es": "Detalle de dirección",
+        "en": "Address details"
+    },
+    "no_addresses_found": {
+        "es": "No hay direcciones",
+        "en": "No addresses"
+    },
+    "search_address": {
+        "es": "Buscar dirección...",
+        "en": "Search address..."
+    },
+    "add_address": {
+        "es": "Agregar dirección",
+        "en": "Add address"
+    },
+    "use_as_default_shipping": {
+        "es": "Usar como dirección principal de envío",
+        "en": "Use as default shipping address"
+    },
+    "use_as_default_billing": {
+        "es": "Usar como dirección principal de facturación",
+        "en": "Use as default billing address"
+    },
+    "same_as_shipping_address": {
+        "es": "Usar esta dirección también para facturación",
+        "en": "Use this address also for billing"
+    },
+    "loading_orders": {
+        "es": "Cargando pedidos...",
+        "en": "Loading orders..."
+    },
+    "no_orders": {
+        "es": "No tienes pedidos aún.",
+        "en": "You have no orders yet."
+    },
+    "order_number": {
+        "es": "# Pedido",
+        "en": "# Order"
+    },
+    "order_date": {
+        "es": "Fecha",
+        "en": "Date"
+    },
+    "order_status": {
+        "es": "Estatus",
+        "en": "Status"
+    },
+    "order_total": {
+        "es": "Total",
+        "en": "Total"
+    },
+    "no_orders_found": {
+        "es": "No hay pedidos",
+        "en": "No orders found"
+    },
+    "search_order": {
+        "es": "Buscar pedido...",
+        "en": "Search order..."
+    },
+    "saving": {
+        "es": "Guardando...",
+        "en": "Saving..."
+    },
+    "phone": {
+        "es": "Teléfono",
+        "en": "Phone"
+    },
+    "billing": {
+        "es": "Facturación",
+        "en": "Billing"
+    },
+    "Enter": {
+        "es": "Ingresar",
+        "en": "Enter"
+    },
+    "back": {
+        "es": "Volver",
+        "en": "Back"
+    },
+    "each": {
+        "es": "c/u",
+        "en": "each"
+    },
+    "Color": {
+        "es": "Color",
+        "en": "Color"
+    },
+    "Size": {
+        "es": "Tamaño",
+        "en": "Size"
+    },
+    "quantity": {
+        "es": "Cantidad",
+        "en": "Quantity"
+    },
+    "subtotal": {
+        "es": "Subtotal",
+        "en": "Subtotal"
+    },
+    "save_money": {
+        "es": "Ahorra",
+        "en": "Save"
+    },
+    "discount": {
+        "es": "de descuento",
+        "en": "discount"
+    },
+    "dicount_total": {
+        "es": "Total descuento",
+        "en": "Total discount"
+    },
+    "checkout_button_text": {
+        "es": "Ir a pagar",
+        "en": "Go to checkout"
+    },
+    "shipping": {
+        "es": "Envío",
+        "en": "Shipping"
+    },
+    "total": {
+        "es": "Total",
+        "en": "Total"
+    },
+    "promo_20off_applied": {
+        "es": "¡Tienes un 20% de descuento aplicado!",
+        "en": "You have a 20% discount applied!"
+    },
+    "promo_free_shipping_applied": {
+        "es": "¡Tienes envío gratis!",
+        "en": "You have free shipping!"
+    },
+    "promo_20off_missing": {
+        "es": "¡Agrega $${missing} más a tu compra y obtén <span className=\"text-green-700\">20% OFF en compras mayores a $200*</span>",
+        "en": "Add $${missing} more to your purchase and get <span className=\"text-green-700\">20% OFF on purchases over $200*</span>"
+    },
+    "promo_free_shipping_missing": {
+        "es": "¡Agrega $${missing} más y obtén <span className=\"text-blue-700\">envío gratis</span>",
+        "en": "Add $${missing} more and get <span className=\"text-blue-700\">free shipping</span>"
+    },
+    "loading_more_products": {
+        "es": "Cargando más productos...",
+        "en": "Loading more products..."
+    },
+    "no_more_products": {
+        "es": "Ya no hay más productos.",
+        "en": "No more products."
+    },
+    "added": {
+        "es": "¡Agregado!",
+        "en": "Added!"
+    },
+    "add_to_cart": {
+        "es": "Agregar al carrito",
+        "en": "Add to cart"
+    },
+    "loading_product": {
+        "es": "Cargando producto...",
+        "en": "Loading product..."
+    },
+    "product_not_found": {
+        "es": "Producto no encontrado.",
+        "en": "Product not found."
+    },
+    "checkout_step1_title": {
+        "es": "Paso 1: Dirección de envío",
+        "en": "Step 1: Shipping address"
+    },
+    "checkout_step2_title": {
+        "es": "Paso 2: Método de pago",
+        "en": "Step 2: Payment method"
+    },
+    "checkout_step3_title": {
+        "es": "Paso 3: Resumen del pedido",
+        "en": "Step 3: Order summary"
+    },
+    "no_saved_addresses": {
+        "es": "No tienes direcciones guardadas.",
+        "en": "You have no saved addresses."
+    },
+    "shipping_method": {
+        "es": "Método de envío",
+        "en": "Shipping method"
+    },
+    "no_shipping_methods": {
+        "es": "No hay métodos de envío disponibles para esta dirección.",
+        "en": "No shipping methods available for this address."
+    },
+    "continue": {
+        "es": "Continuar",
+        "en": "Continue"
+    },
+    "payment_method": {
+        "es": "Método de pago",
+        "en": "Payment method"
+    },
+    "no_payment_methods": {
+        "es": "No hay métodos de pago disponibles.",
+        "en": "No payment methods available."
+    },
+    "order_summary": {
+        "es": "Resumen del pedido",
+        "en": "Order summary"
+    },
+    "products": {
+        "es": "Productos",
+        "en": "Products"
+    },
+    "shipping_address": {
+        "es": "Dirección de envío",
+        "en": "Shipping address"
+    },
+    "billing_address": {
+        "es": "Dirección de facturación",
+        "en": "Billing address"
+    },
+    "not_selected": {
+        "es": "No seleccionada",
+        "en": "Not selected"
+    },
+    "create_order": {
+        "es": "Crear orden",
+        "en": "Create order"
+    },
+    "creating_order": {
+        "es": "Creando orden...",
+        "en": "Creating order..."
+    },
+    "loading_payment_methods": {
+        "es": "Cargando métodos de pago...",
+        "en": "Loading payment methods..."
+    },
+    "no_payment_methods_found": {
+        "es": "No se encontraron métodos de pago.",
+        "en": "No payment methods found."
+    },
+    "no_shipping_methods_found": {
+        "es": "No se encontraron métodos de envío.",
+        "en": "No shipping methods found."
+    },
+    "no_selected_billing_address": {
+        "es": "No se ha seleccionado una dirección de facturación.",
+        "en": "No billing address selected."
+    },
+    "no_selected_shipping_address": {
+        "es": "No se ha seleccionado una dirección de envío.",
+        "en": "No shipping address selected."
+    },
+    "place_order": {
+        "es": "Realizar pedido",
+        "en": "Place order"
+    },
+    "order_created": {
+        "es": "¡Orden creada!",
+        "en": "Order created!"
+    },
+    "order_created_message_error": {
+        "es": "No se pudo obtener el número de orden.",
+        "en": "Could not retrieve order number."
+    },
+    "order_status_pending": {
+        "es": "Pendiente",
+        "en": "Pending"
+    },
+    "order_status_processing": {
+        "es": "Procesando",
+        "en": "Processing"
+    },
+    "order_status_complete": {
+        "es": "Completada",
+        "en": "Complete"
+    },
+    "order_status_closed": {
+        "es": "Cerrada",
+        "en": "Closed"
+    },
+    "order_status_canceled": {
+        "es": "Cancelada",
+        "en": "Canceled"
+    },
+    "order_status_holded": {
+        "es": "En espera",
+        "en": "On Hold"
+    },
+    "order_status_payment_review": {
+        "es": "Revisión de pago",
+        "en": "Payment Review"
+    },
+    "your_order_number": {
+        "es": "Tu número de orden es",
+        "en": "Your order number is"
+    },
+    "results_for": {
+        "es": "Resultados para",
+        "en": "Results for"
+    },
+    "login_incorrect_or_disabled": {
+        "es": "El inicio de sesión fue incorrecto o tu cuenta está temporalmente deshabilitada. Por favor, espera e inténtalo de nuevo.",
+        "en": "The account sign-in was incorrect or your account is disabled temporarily. Please wait and try again later."
+    },
+    "confirm_remove_title": {
+        "es": "¿Eliminar producto?",
+        "en": "Remove product?"
+    },
+    "confirm_remove_text": {
+        "es": "¿Estás seguro de que deseas eliminar este producto del carrito?",
+        "en": "Are you sure you want to remove this product from the cart?"
+    },
+    "confirm_remove_yes": {
+        "es": "Sí, eliminar",
+        "en": "Yes, remove"
+    },
+    "confirm_remove_no": {
+        "es": "Cancelar",
+        "en": "Cancel"
+    },
+    "confirm_remove_title_address": {
+        "es": "¿Eliminar dirección?",
+        "en": "Remove address?"
+    },
+    "confirm_remove_text_address": {
+        "es": "¿Estás seguro de que deseas eliminar esta dirección?",
+        "en": "Are you sure you want to remove this address?"
+    },
+    "select_options_title": {
+        "es": "Opciones requeridas",
+        "en": "Required options"
+    },
+    "select_options_text": {
+        "es": "Selecciona todas las opciones antes de agregar al carrito.",
+        "en": "Please select all options before adding to cart."
+    },
+    "ok": {
+        "es": "Aceptar",
+        "en": "OK"
+    },
+    "no_selected_varian_title": {
+        "es": "Variante no encontrada",
+        "en": "Variant not found"
+    },
+    "no_selected_variant_text": {
+        "es": "No se pudo encontrar la variante seleccionada.",
+        "en": "Could not find the selected variant."
+    },
+    "no_selected_payment_title": {
+        "es": "Método de pago no encontrado",
+        "en": "Payment method not found"
+    },
+    "no_selected_payment_text": {
+        "es": "No se pudo encontrar el método de pago seleccionado.",
+        "en": "Could not find the selected payment method."
+    },
+    "no_selected_shipping_title": {
+        "es": "Método de envío no encontrado",
+        "en": "Shipping method not found"
+    },
+    "no_selected_shipping_text": {
+        "es": "No se pudo encontrar el método de envío seleccionado.",
+        "en": "Could not find the selected shipping method."
+    },
+    "no_cannot_add_to_cart_title": {
+        "es": "No se pudo agregar al carrito",
+        "en": "Could not add to cart"
+    },
+    "no_cannot_add_to_cart_text": {
+        "es": "No se pudo agregar al carrito. Intenta de nuevo.",
+        "en": "Could not add to cart. Please try again."
+    }
+}

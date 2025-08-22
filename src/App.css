@@ -1,0 +1,50 @@
+/** ********************************************
+**             THEMES DARK AND LIGHT
+** ****************************************** **/
+:root {
+  --bg-color: white;
+  --bg-color-dark: #9ea1a8;
+  --text-color: black;
+  --text-color-negative: white;
+  --header-bg: white;
+  --header-text: black;
+  --border-color: #e5e7eb;
+  --overlay-bg: rgba(26, 32, 44, 0.8);
+}
+
+.theme-dark {
+  --bg-color: #1a202c;
+  --bg-color-dark: #191f29;
+  --text-color: white;
+  --text-color-negative: black;
+  --header-bg: #2d3748;
+  --header-text: white;
+  --border-color: #4a5568;
+  --overlay-bg: rgba(92, 91, 91, 0.747);
+}
+
+/* ******************************************** *
+**            GLOBAL STYLES
+** ******************************************** */
+/* Estilos para el header sticky */
+header {
+  will-change: transform;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+header.sticky {
+  backdrop-filter: blur(8px);
+  background: var(--header-bg) !important;
+}
+/** ******************************************* *
+**             CATALOG COMPONENT STYLES
+** ******************************************* */
+.catalog-container .grid-catalog-container .content-product-item {
+    --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / 47%), 0 1px 2px -1px rgb(0 0 0 / 53%);
+    box-shadow: -1px 4px 5px 3px #00000040,
+                var(--tw-inset-ring-shadow) 0 0 #0000,
+                var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+/** ******************************************** *
+ **          CART COMPONENT STYLES
+** ******************************************** */
